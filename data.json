@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T23:42:21.750543+00:00",
+  "updated_at": "2026-12-27T00:05:27.725690+00:00",
   "sources": [
     {
       "name": "iNaturalist public API (no key)",
@@ -14,7 +14,7 @@
       "url": "https://www.facebook.com/groups/1185047925030728/"
     }
   ],
-  "area": "Caithness coast, Pentland Firth and Moray Firth",
+  "area": "Within 50 km of Thurso",
   "bounding_box": {
     "swlat": 58.3,
     "swlng": -4.6,
@@ -25,44 +25,9 @@
     "latitude": 58.5936,
     "longitude": -3.5221
   },
+  "radius_km": 50.0,
   "near_thurso_km": 15.0,
   "sightings": [
-    {
-      "approx_location": true,
-      "count": 2,
-      "date": "2026-12-23",
-      "is_shark": false,
-      "latitude": 57.691,
-      "longitude": -2.82,
-      "observer": null,
-      "photo": null,
-      "place": "Nelson's Seat, Cullen",
-      "quality": null,
-      "scientific_name": "Tursiops truncatus",
-      "source": "Facebook group",
-      "species": "Bottlenose dolphin",
-      "url": "https://www.facebook.com/groups/1185047925030728/permalink/3613917992143697/",
-      "distance_km": 108.5,
-      "near_thurso": false
-    },
-    {
-      "approx_location": true,
-      "count": null,
-      "date": "2026-12-17",
-      "is_shark": false,
-      "latitude": 57.672,
-      "longitude": -3.085,
-      "observer": null,
-      "photo": null,
-      "place": "Off WDC Spey Bay",
-      "quality": null,
-      "scientific_name": "Tursiops truncatus",
-      "source": "Facebook group",
-      "species": "Bottlenose dolphin",
-      "url": "https://www.facebook.com/groups/1185047925030728/permalink/3606717106197119/",
-      "distance_km": 105.6,
-      "near_thurso": false
-    },
     {
       "approx_location": true,
       "count": 1,
@@ -79,42 +44,6 @@
       "species": "Minke whale",
       "url": "https://www.facebook.com/groups/1185047925030728/permalink/3605023129699850/",
       "distance_km": 31.3,
-      "near_thurso": false
-    },
-    {
-      "approx_location": true,
-      "count": null,
-      "date": "2026-12-16",
-      "is_shark": false,
-      "latitude": 57.7,
-      "longitude": -2.95,
-      "observer": null,
-      "photo": null,
-      "place": "Strathlene to Macduff coast",
-      "quality": null,
-      "scientific_name": "Tursiops truncatus",
-      "source": "Facebook group",
-      "species": "Bottlenose dolphin",
-      "url": "https://www.facebook.com/groups/1185047925030728/permalink/3605237043011792/",
-      "distance_km": 104.9,
-      "near_thurso": false
-    },
-    {
-      "approx_location": true,
-      "count": null,
-      "date": "2026-12-16",
-      "is_shark": false,
-      "latitude": 57.579,
-      "longitude": -4.093,
-      "observer": null,
-      "photo": null,
-      "place": "Chanonry Point",
-      "quality": null,
-      "scientific_name": "Tursiops truncatus",
-      "source": "Facebook group",
-      "species": "Bottlenose dolphin",
-      "url": "https://www.facebook.com/groups/1185047925030728/permalink/3605326616336168/",
-      "distance_km": 117.7,
       "near_thurso": false
     },
     {
@@ -1106,6 +1035,78 @@
       "approx_location": false,
       "distance_km": 17.6,
       "near_thurso": false
+    },
+    {
+      "date": "2026-07-14",
+      "species": "Grey seal",
+      "scientific_name": "Halichoerus grypus",
+      "place": "Highland, Scotland, GB",
+      "count": null,
+      "latitude": 58.670212,
+      "longitude": -3.140055,
+      "url": "https://www.inaturalist.org/observations/382579541",
+      "photo": "https://static.inaturalist.org/photos/700142668/medium.jpg",
+      "quality": "research",
+      "observer": "annahawranek",
+      "is_shark": false,
+      "source": "iNaturalist",
+      "approx_location": false,
+      "distance_km": 23.7,
+      "near_thurso": false
+    },
+    {
+      "date": "2026-07-14",
+      "species": "Grey seal",
+      "scientific_name": "Halichoerus grypus",
+      "place": "John o' Groats, UK",
+      "count": null,
+      "latitude": 58.645222,
+      "longitude": -3.05819,
+      "url": "https://www.inaturalist.org/observations/381696846",
+      "photo": "https://static.inaturalist.org/photos/698444422/medium.jpg",
+      "quality": "research",
+      "observer": "annahawranek",
+      "is_shark": false,
+      "source": "iNaturalist",
+      "approx_location": false,
+      "distance_km": 27.5,
+      "near_thurso": false
+    },
+    {
+      "date": "2026-07-05",
+      "species": "Orca",
+      "scientific_name": "Orcinus orca",
+      "place": "Scotland, GB",
+      "count": null,
+      "latitude": 58.7650419964,
+      "longitude": -3.0415261406,
+      "url": "https://www.inaturalist.org/observations/378797786",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/692826600/medium.jpg",
+      "quality": "research",
+      "observer": "julien_roux",
+      "is_shark": false,
+      "source": "iNaturalist",
+      "approx_location": false,
+      "distance_km": 33.7,
+      "near_thurso": false
+    },
+    {
+      "date": "2026-06-22",
+      "species": "Grey seal",
+      "scientific_name": "Halichoerus grypus",
+      "place": "Sunrise, Scrabster, Thurso KW14 7UJ, UK",
+      "count": null,
+      "latitude": 58.6120083333,
+      "longitude": -3.5489916667,
+      "url": "https://www.inaturalist.org/observations/374285577",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/684105487/medium.jpg",
+      "quality": "research",
+      "observer": "aaron57120",
+      "is_shark": false,
+      "source": "iNaturalist",
+      "approx_location": false,
+      "distance_km": 2.6,
+      "near_thurso": true
     }
   ]
 }
