@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Caithness Cetaceans: whales, dolphins and porpoises on the Caithness coast</title>
-<meta name="description" content="Recent whale, dolphin, porpoise and seal sightings on the Caithness coast and Moray Firth, where to watch, and who keeps the records. Updated weekly.">
+<meta name="description" content="Recent whale, dolphin, porpoise and seal sightings within 50 km of Thurso, where to watch, and who keeps the records. Updated weekly.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -113,6 +113,33 @@ h2{font-size:20px}.subtabs{gap:2px 12px}.subtabs button{font-size:13.5px}
 .species>header .sname{font-size:16px}
 .dist{margin-left:0}
 }
+
+.crumbs{display:flex;flex-wrap:wrap;gap:4px 8px;align-items:center;font-size:13.5px;color:var(--muted);margin:18px 0 4px}
+.crumbs a{font-weight:700;padding:6px 2px}
+.drill-head{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:6px 0 4px}
+.drill-head h2{border:0;margin:0;padding:0}
+.back-btn{font:800 13px var(--sans);padding:10px 14px;min-height:44px;border:1.5px solid var(--forest-mid);border-radius:6px;background:transparent;color:var(--forest);cursor:pointer}
+.back-btn:hover{background:var(--wood)}
+a.bar-row{text-decoration:none;color:var(--ink);min-height:44px;border-radius:6px;padding:4px 6px;margin:1px -6px}
+a.bar-row:hover{background:var(--wood)}
+.sight-list li{cursor:pointer}
+.sight-list li:hover{border-color:var(--ochre)}
+.sight-list .what a{color:var(--forest);text-decoration:none}
+.sight-list .what a:hover{text-decoration:underline}
+.latest-feature h3 a{color:var(--forest);text-decoration:none}
+.latest-feature h3 a:hover{text-decoration:underline}
+.species>header .sname a{color:#f4efe4;text-decoration:none}
+.species>header .sname a:hover{text-decoration:underline}
+.spot h3 a{color:var(--forest);text-decoration:none}
+.spot h3 a:hover{text-decoration:underline}
+.drill-link{display:inline-flex;align-items:center;min-height:44px;font-weight:800}
+.detail{background:var(--card);border:1px solid var(--hairline);border-top:3px solid var(--ochre);border-radius:6px;padding:16px 18px;margin:12px 0}
+.detail dl{display:grid;grid-template-columns:170px 1fr;gap:6px 16px;margin:10px 0}
+.detail dt{font:800 12px var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--muted);padding-top:3px}
+.detail dd{margin:0}
+.detail img.photo{max-width:100%;border-radius:6px;border:1px solid var(--hairline)}
+:focus-visible{outline:3px solid var(--ochre);outline-offset:2px}
+@media(max-width:640px){.detail dl{grid-template-columns:1fr}.detail dt{padding-top:8px}}
 </style>
 </head>
 <body>
@@ -121,9 +148,9 @@ h2{font-size:20px}.subtabs{gap:2px 12px}.subtabs button{font-size:13.5px}
 <img class="hero-img" src="images/hero-firth.webp" alt="Generated illustration of a northern firth at dawn, cliffs and a small lighthouse">
 <div class="hero-shade" aria-hidden="true"></div>
 <div class="wrap">
-<p class="eyebrow">Field notes · Caithness and the Moray Firth</p>
+<p class="eyebrow">Field notes · Within 50 km of Thurso</p>
 <h1>Caithness Cetaceans</h1>
-<p>Whales, dolphins, porpoises and seals along the Caithness coast, from Thurso to John o&rsquo; Groats, with Moray Firth reports from the local sightings group.</p>
+<p>Whales, dolphins, porpoises and seals within 50 km of Thurso, along the Caithness coast from Scrabster to John o&rsquo; Groats and down to Latheron.</p>
 </div>
 <div class="hero-cap"><span><b>Updated weekly</b> · Sundays</span><span><b>Last updated</b> · <span id="updated-top">loading</span></span><span><b>Newest sighting</b> · <span id="newest-top">loading</span></span></div>
 </header>
@@ -143,7 +170,7 @@ h2{font-size:20px}.subtabs{gap:2px 12px}.subtabs button{font-size:13.5px}
 
 <div data-panel="latest" id="panel-latest" role="tabpanel" aria-labelledby="tab-latest">
 <h2>Latest sightings</h2>
-<p class="note">Gathered once a week, on Sundays, from three sources: <b>iNaturalist</b>, the <b>Sea Watch Foundation</b> recent sightings for Orkney and North Scotland, and the <b>Caithness and Moray Firth Cetacean Sightings</b> Facebook group. This is a weekly roundup, not a live feed. Distances are from Thurso, and <b>Near Thurso</b> means within 15 km. Places named in a report rather than pinned are matched to the coast and marked with an approximate distance.</p>
+<p class="note">Gathered once a week, on Sundays, from three sources: <b>iNaturalist</b>, the <b>Sea Watch Foundation</b> recent sightings for Orkney and North Scotland, and the <b>Caithness and Moray Firth Cetacean Sightings</b> Facebook group. This is a weekly roundup, not a live feed. Only sightings within 50 km of Thurso are listed. Distances are from Thurso, and <b>Near Thurso</b> means within 15 km. Places named in a report rather than pinned are matched to the coast and marked with an approximate distance.</p>
 <div class="latest-feature" id="latest-feature"></div>
 <div class="sort-row" id="sort-row" role="group" aria-label="Sort sightings">
 <span>Sort</span>
@@ -304,7 +331,7 @@ h2{font-size:20px}.subtabs{gap:2px 12px}.subtabs button{font-size:13.5px}
 <h2>Stats</h2>
 <p class="note" id="stats-intro">Working out the numbers from the current sightings list.</p>
 <div class="chart-grid" id="stats-charts"></div>
-<p class="note">All figures are counted from the sightings list on the Latest tab, which holds the most recent records gathered each week. They describe what was reported, not how many animals were really there. Calm weekends and keen watchers both leave their mark on numbers like these.</p>
+<p class="note">All figures are counted from the sightings list on the Latest tab: the most recent records within 50 km of Thurso, gathered each week. Click any bar to drill down to those sightings. They describe what was reported, not how many animals were really there. Calm weekends and keen watchers both leave their mark on numbers like these.</p>
 </div>
 
 <div data-panel="trackers" id="panel-trackers" role="tabpanel" aria-labelledby="tab-trackers" hidden>
@@ -474,20 +501,29 @@ h2{font-size:20px}.subtabs{gap:2px 12px}.subtabs button{font-size:13.5px}
 
 <div data-panel="about" id="panel-about" role="tabpanel" aria-labelledby="tab-about" hidden>
 <h2>About this page</h2>
-<p>A field notebook for the Caithness coast, from Thurso to John o&rsquo; Groats, with Moray Firth reports included because the local sightings group covers both shores.</p>
-<p>Sightings are gathered every Sunday from iNaturalist, the Sea Watch Foundation and the Caithness and Moray Firth Cetacean Sightings Facebook group, then listed most recent first with distances from Thurso. Nothing here is verified by this page. Each record links to where it was reported, so you can judge it for yourself.</p>
+<p>A field notebook for the Caithness coast within 50 km of Thurso, from Scrabster to John o&rsquo; Groats and down to Latheron. Reports from further away, including the Moray Firth south shore, are left out.</p>
+<p>Sightings are gathered every Sunday from iNaturalist, the Sea Watch Foundation and the Caithness and Moray Firth Cetacean Sightings Facebook group, then filtered to sightings within 50 km of Thurso and listed most recent first with distances from Thurso. Nothing here is verified by this page. Each record links to where it was reported, so you can judge it for yourself.</p>
 <p>The masthead picture and the paper texture are generated illustrations, made for this page. They are not photographs and they are not sightings. The species glyphs are hand-drawn.</p>
 <p>Watch by the Scottish Marine Wildlife Watching Code: keep your distance, never chase or crowd an animal, and let it come to you, or not at all.</p>
 </div>
+
+<div data-panel="drill" id="panel-drill" role="region" aria-label="Drill-down" hidden>
+<nav class="crumbs" id="crumbs" aria-label="Breadcrumb"></nav>
+<div class="drill-head"><button class="back-btn" id="drill-back" type="button">&larr; Back</button><h2 id="drill-title">Sightings</h2></div>
+<p class="note" id="drill-intro"></p>
+<div id="drill-body"></div>
+<ul class="sight-list" id="drill-list"></ul>
+</div>
 </main>
 <footer class="site"><div class="wrap">
-<p>Caithness Cetaceans, a field notebook for the Caithness coast. Updated weekly from iNaturalist, Sea Watch Foundation and the local Facebook sightings group.</p>
+<p>Caithness Cetaceans, a field notebook for the coast within 50 km of Thurso. Updated weekly from iNaturalist, Sea Watch Foundation and the local Facebook sightings group.</p>
 <p>Built for Ian Cleary. Reworked December 2026.</p>
 </div></footer>
 <script>
 (function(){
 "use strict";
 var tabs=[].slice.call(document.querySelectorAll('.subtabs [role="tab"]'));
+var navDepth=0;
 function show(name,push){
   tabs.forEach(function(t){
     var on=t.getAttribute('data-tab')===name;
@@ -495,7 +531,9 @@ function show(name,push){
     t.tabIndex=on?0:-1;
     document.getElementById('panel-'+t.getAttribute('data-tab')).hidden=!on;
   });
-  if(push&&history.replaceState)history.replaceState(null,'','#'+name);
+  document.getElementById('panel-drill').hidden=true;
+  document.getElementById('stats-band').hidden=false;
+  if(push&&history.pushState){history.pushState(null,'','#'+name);navDepth++;}
 }
 tabs.forEach(function(t,i){
   t.addEventListener('click',function(){show(t.getAttribute('data-tab'),true);});
@@ -508,8 +546,7 @@ tabs.forEach(function(t,i){
     if(j!==null){e.preventDefault();tabs[j].focus();show(tabs[j].getAttribute('data-tab'),true);}
   });
 });
-var start=(location.hash||'').replace('#','');
-if(tabs.some(function(t){return t.getAttribute('data-tab')===start;}))show(start,false);
+/* routing is set up below, once the sightings data has loaded */
 var big=document.getElementById('bigtext');
 big.addEventListener('click',function(){
   var on=document.documentElement.classList.toggle('bigtext');
@@ -534,10 +571,19 @@ function linkLabel(s){
   return 'iNaturalist \u2197';}
 function el(tag,cls,text){var e=document.createElement(tag);if(cls)e.className=cls;
   if(text!==undefined)e.textContent=text;return e;}
+function slug(text){return String(text||'').toLowerCase().replace(/&rsquo;|['\u2019]/g,'')
+  .replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'');}
+function sightingId(s){var key=(s.species||'')+'|'+(s.date||'')+'|'+(s.place||'')+'|'+(s.url||'');
+  var h=5381;for(var i=0;i<key.length;i++)h=((h<<5)+h+key.charCodeAt(i))>>>0;
+  return slug(s.species)+'-'+(s.date||'nodate')+'-'+h.toString(36);}
+function sightingHref(s){return '#sighting/'+sightingId(s);}
+function speciesHref(name){return '#species/'+slug(name);}
+function placeHref(name){return '#place/'+slug(name);}
 function renderLatest(s){
   feature.innerHTML='';if(!s){feature.style.display='none';return;}
   feature.appendChild(el('p','kicker','Newest sighting'));
-  var h=el('h3','',s.species+(s.count?' \u00d7'+s.count:'')+' ');
+  var h=el('h3');var ha=el('a','',s.species+(s.count?' \u00d7'+s.count:'')+' ');
+  ha.href=sightingHref(s);h.appendChild(ha);
   h.appendChild(el('span','latin',s.scientific_name||''));feature.appendChild(h);
   feature.appendChild(el('p','',fmtDate(s.date)+' \u00b7 '+(s.place||'Caithness coast')));
   var p=el('p');var d=distKm(s);
@@ -547,12 +593,16 @@ function renderLatest(s){
   feature.appendChild(p);
   if(s.url){var a=el('a','',linkLabel(s));a.href=s.url;a.target='_blank';a.rel='noopener';feature.appendChild(a);}
 }
-function renderList(rs){
-  list.innerHTML='';
+function renderList(rs,container){
+  container=container||list;
+  container.innerHTML='';
   rs.forEach(function(s){
     var li=el('li');
     li.appendChild(el('span','when',fmtDate(s.date)));
-    var what=el('span','what',s.species+(s.count?' \u00d7'+s.count:'')+' ');
+    var what=el('span','what');
+    var wa=el('a','',s.species+(s.count?' \u00d7'+s.count:'')+' ');wa.href=sightingHref(s);
+    wa.setAttribute('aria-label',s.species+' at '+(s.place||'the Caithness coast')+', '+fmtDate(s.date)+'. See details');
+    what.appendChild(wa);
     what.appendChild(el('span','latin',s.scientific_name||''));li.appendChild(what);
     li.appendChild(el('span','where',s.place||'Caithness coast'));
     if(s.is_shark)li.appendChild(el('span','shark-tag','Fish, not a mammal'));
@@ -560,7 +610,10 @@ function renderList(rs){
     if(d)li.appendChild(el('span','dist'+(s.near_thurso?' near':''),s.near_thurso?'Near Thurso \u00b7 '+d:d));
     li.appendChild(el('span','src-tag',sourceShort(s)));
     if(s.url){var a=el('a','src',linkLabel(s));a.href=s.url;a.target='_blank';a.rel='noopener';li.appendChild(a);}
-    list.appendChild(li);
+    li.addEventListener('click',function(e){
+      if(e.target.closest('a'))return;
+      location.hash=sightingHref(s);});
+    container.appendChild(li);
   });
 }
 function applySort(){
@@ -580,7 +633,8 @@ function barChart(title,entries,cls,note){
   var card=el('div','chart');card.appendChild(el('h3','',title));
   var max=Math.max.apply(null,entries.map(function(e){return e[1];}).concat([1]));
   entries.forEach(function(e){
-    var row=el('div','bar-row');
+    var row=e[2]?el('a','bar-row'):el('div','bar-row');
+    if(e[2]){row.href=e[2];row.setAttribute('aria-label',e[0]+': '+e[1]+' sightings. See them');}
     row.appendChild(el('span','',e[0]));
     var track=el('span','bar-track'),fill=el('span','bar-fill '+(cls||''));
     fill.style.width=Math.round(100*e[1]/max)+'%';track.appendChild(fill);row.appendChild(track);
@@ -606,20 +660,22 @@ function renderStats(data){
     fmtDate(oldest&&oldest.date)+' to '+fmtDate(newest&&newest.date)+
     '. Last gathered '+fmtUpdated(data.updated_at)+', and gathered again each Sunday.';
   var grid=document.getElementById('stats-charts');
-  grid.appendChild(barChart('Sightings by species',sortedEntries(species),'',
-    'Records in the current list, most reported first.'));
+  grid.appendChild(barChart('Sightings by species',
+    sortedEntries(species).map(function(e){return [e[0],e[1],speciesHref(e[0])];}),'',
+    'Records in the current list, most reported first. Click a species to see its sightings.'));
   var months=countBy(function(s){return (s.date||'').slice(0,7);});
   var monthEntries=Object.keys(months).sort().map(function(k){
     var d=new Date(k+'-15T12:00:00');
-    return [d.toLocaleDateString('en-GB',{month:'short',year:'numeric'}),months[k]];});
+    return [d.toLocaleDateString('en-GB',{month:'short',year:'numeric'}),months[k],'#month/'+k];});
   grid.appendChild(barChart('Sightings by month',monthEntries,'ochre',
     'The list only holds the most recent records, so older months thin out as newer sightings arrive.'));
   var sources=countBy(function(s){return sourceShort(s);});
   grid.appendChild(barChart('Where reports came from',sortedEntries(sources),'rust',
     'iNat + Sea Watch means the same event was reported in both places and is listed once.'));
   var places=countBy(function(s){return s.place;});
-  grid.appendChild(barChart('Most reported places',sortedEntries(places).slice(0,8),'forest',
-    'Place names as reported, so one bay can appear under more than one name.'));
+  grid.appendChild(barChart('Most reported places',
+    sortedEntries(places).slice(0,8).map(function(e){return [e[0],e[1],placeHref(e[0])];}),'forest',
+    'Place names as reported, so one bay can appear under more than one name. Click a place to see its sightings.'));
   var facts=el('div','chart wide');facts.appendChild(el('h3','','Nearest and newest'));
   var nearest=rows.filter(function(s){return s.distance_km!=null;})
     .sort(function(a,b){return a.distance_km-b.distance_km;})[0];
@@ -635,6 +691,178 @@ function renderStats(data){
   facts.appendChild(ul);grid.appendChild(facts);
 }
 
+/* ---- drill-downs: species, place, month and single sightings ---- */
+var PLACE_GROUPS={
+  'dunnet-head':{title:'Dunnet Head',match:/dunnet head|offshore dunnet/i},
+  'duncansby-head-stacks':{title:'Duncansby Head',match:/duncansby/i},
+  'john-o-groats':{title:'John o\u2019 Groats',match:/groats/i},
+  'gills-bay':{title:'Gills Bay',match:/gills/i},
+  'brough-bay':{title:'Brough Bay',match:/brough/i},
+  'dunnet-bay':{title:'Dunnet Bay',match:/dunnet/i},
+  'thurso-bay-scrabster':{title:'Thurso Bay and Scrabster',match:/thurso|scrabster|holborn/i},
+  'sandside-head':{title:'Sandside Head',match:/sandside|reay/i},
+  'auckengill':{title:'Auckengill',match:/auckengill/i}
+};
+var drillParent='#latest';
+function setCrumbs(items){
+  var nav=document.getElementById('crumbs');nav.innerHTML='';
+  items.forEach(function(it,i){
+    if(i)nav.appendChild(el('span','','\u203a'));
+    if(it[1]&&i<items.length-1){var a=el('a','',it[0]);a.href=it[1];nav.appendChild(a);}
+    else nav.appendChild(el('span','',it[0]));
+  });
+}
+function showDrill(title,intro,crumbs,parent){
+  tabs.forEach(function(t){
+    t.setAttribute('aria-selected','false');t.tabIndex=-1;
+    document.getElementById('panel-'+t.getAttribute('data-tab')).hidden=true;
+  });
+  document.getElementById('stats-band').hidden=true;
+  document.getElementById('panel-drill').hidden=false;
+  document.getElementById('drill-title').textContent=title;
+  document.getElementById('drill-intro').textContent=intro||'';
+  document.getElementById('drill-body').innerHTML='';
+  document.getElementById('drill-list').innerHTML='';
+  drillParent=parent||'#latest';
+  setCrumbs(crumbs);
+  window.scrollTo(0,0);
+}
+document.getElementById('drill-back').addEventListener('click',function(){
+  if(navDepth>0){navDepth--;history.back();}
+  else location.hash=drillParent;
+});
+function drillList(rs,emptyText){
+  if(!rs.length){
+    document.getElementById('drill-body').appendChild(
+      el('p','note',emptyText||'No sightings in the current list match. The list only holds recent records within 50 km of Thurso.'));
+    return;
+  }
+  renderList(rs,document.getElementById('drill-list'));
+}
+function summaryLine(rs){
+  if(!rs.length)return '';
+  var newest=rs[0];
+  var nearest=rs.filter(function(s){return s.distance_km!=null;})
+    .sort(function(a,b){return a.distance_km-b.distance_km;})[0];
+  var text=rs.length+(rs.length===1?' sighting':' sightings')+' in the current list, within 50 km of Thurso. Newest: '+fmtDate(newest.date)+'.';
+  if(nearest)text+=' Nearest to Thurso: '+distKm(nearest)+' ('+(nearest.place||'')+').';
+  return text;
+}
+function drillSpecies(slugName){
+  var rs=rows.filter(function(s){return slug(s.species)===slugName;});
+  var name=rs.length?rs[0].species:slugName.replace(/-/g,' ');
+  showDrill(name,summaryLine(rs),
+    [['Latest','#latest'],['Species','#species'],[name]],'#species');
+  drillList(rs,'No '+name+' sightings in the current list. The species guide on the Species tab covers when to look.');
+}
+function drillPlace(slugName){
+  var group=PLACE_GROUPS[slugName],rs,title;
+  if(group){
+    title=group.title;
+    rs=rows.filter(function(s){return group.match.test(s.place||'');});
+  }else{
+    rs=rows.filter(function(s){return slug(s.place)===slugName;});
+    title=rs.length?rs[0].place:slugName.replace(/-/g,' ');
+  }
+  var species={};rs.forEach(function(s){species[s.species]=1;});
+  var intro=summaryLine(rs);
+  if(rs.length)intro+=' Species seen here: '+Object.keys(species).sort().join(', ')+'.';
+  showDrill(title,intro,
+    [['Latest','#latest'],['Places to watch','#places'],[title]],'#places');
+  drillList(rs);
+}
+function drillMonth(ym){
+  var rs=rows.filter(function(s){return (s.date||'').slice(0,7)===ym;});
+  var d=new Date(ym+'-15T12:00:00');
+  var title=isNaN(d)?ym:d.toLocaleDateString('en-GB',{month:'long',year:'numeric'});
+  showDrill(title,summaryLine(rs),
+    [['Latest','#latest'],['Stats','#stats'],[title]],'#stats');
+  drillList(rs);
+}
+function drillSighting(id){
+  var s=rows.filter(function(r){return sightingId(r)===id;})[0];
+  if(!s){
+    showDrill('Sighting not in the list','That record is no longer in the current list, which holds recent sightings within 50 km of Thurso.',
+      [['Latest','#latest'],['Sighting']],'#latest');
+    return;
+  }
+  showDrill(s.species+(s.count?' \u00d7'+s.count:''),
+    fmtDate(s.date)+' \u00b7 '+(s.place||'Caithness coast'),
+    [['Latest','#latest'],[s.species,speciesHref(s.species)],['Sighting']],'#latest');
+  var body=document.getElementById('drill-body');
+  var card=el('div','detail');
+  if(s.photo){var img=el('img','photo');img.src=s.photo;
+    img.alt='Photograph from the '+sourceShort(s)+' record of this sighting';
+    img.loading='lazy';card.appendChild(img);}
+  var dl=el('dl');
+  function fact(k,v){if(v===null||v===undefined||v==='')return;
+    dl.appendChild(el('dt','',k));dl.appendChild(el('dd','',String(v)));}
+  fact('Species',s.species+(s.scientific_name?' ('+s.scientific_name+')':''));
+  fact('Date',fmtDate(s.date));
+  fact('Place',s.place||'Caithness coast');
+  fact('Distance from Thurso',distKm(s)?distKm(s)+(s.near_thurso?' (near Thurso)':'')+(s.approx_location?', approximate, matched from the place named in the report':''):null);
+  fact('Count',s.count);
+  fact('Source',sourceShort(s));
+  fact('Reported by',s.observer);
+  fact('Record quality',s.quality);
+  if(s.is_shark)fact('Note','A fish, not a mammal.');
+  card.appendChild(dl);
+  if(s.url){var a=el('a','drill-link',linkLabel(s)+' : see the original report');
+    a.href=s.url;a.target='_blank';a.rel='noopener';card.appendChild(a);}
+  var more=el('p');
+  var a1=el('a','drill-link','All '+s.species.toLowerCase()+' sightings');a1.href=speciesHref(s.species);
+  more.appendChild(a1);
+  if(s.place){more.appendChild(document.createTextNode(' \u00b7 '));
+    var a2=el('a','drill-link','Sightings at '+s.place);a2.href=placeHref(s.place);
+    more.appendChild(a2);}
+  if(s.date){more.appendChild(document.createTextNode(' \u00b7 '));
+    var a3=el('a','drill-link','Sightings that month');a3.href='#month/'+s.date.slice(0,7);
+    more.appendChild(a3);}
+  card.appendChild(more);
+  body.appendChild(card);
+}
+function route(){
+  var hash=(location.hash||'').replace(/^#/,'');
+  var parts=hash.split('/');
+  if(parts.length===2&&rows.length){
+    if(parts[0]==='species')return drillSpecies(parts[1]);
+    if(parts[0]==='place')return drillPlace(parts[1]);
+    if(parts[0]==='month')return drillMonth(parts[1]);
+    if(parts[0]==='sighting')return drillSighting(parts[1]);
+  }
+  var name=tabs.some(function(t){return t.getAttribute('data-tab')===hash;})?hash:'latest';
+  show(name,false);
+}
+window.addEventListener('hashchange',route);
+window.addEventListener('popstate',route);
+function linkifyCards(){
+  document.querySelectorAll('#panel-species .species>header .sname').forEach(function(n){
+    var name=n.childNodes[0].textContent.trim();
+    var a=el('a','',name+' ');a.href=speciesHref(name);
+    a.setAttribute('aria-label',name+': see recent sightings within 50 km of Thurso');
+    n.replaceChild(a,n.childNodes[0]);
+    var card=n.closest('.species');
+    var count=rows.filter(function(s){return slug(s.species)===slug(name);}).length;
+    var p=el('p','when');var link=el('a','drill-link',
+      count?('See '+count+' recent sighting'+(count===1?'':'s')+' \u203a'):'No recent sightings in the list');
+    if(count)link.href=speciesHref(name);
+    p.appendChild(link);card.appendChild(p);
+  });
+  document.querySelectorAll('#panel-places .spot h3').forEach(function(h){
+    var name=h.textContent.trim();
+    var a=el('a','',name);a.href=placeHref(name);
+    a.setAttribute('aria-label',name+': see recent sightings there');
+    h.textContent='';h.appendChild(a);
+    var group=PLACE_GROUPS[slug(name)];
+    var count=group?rows.filter(function(s){return group.match.test(s.place||'');}).length:0;
+    var p=el('p');var link=el('a','drill-link',
+      count?('See '+count+' recent sighting'+(count===1?'':'s')+' here \u203a'):'No recent sightings in the list');
+    if(count)link.href=placeHref(name);
+    p.appendChild(link);h.closest('.spot').appendChild(p);
+  });
+}
+
+
 fetch('data.json').then(function(r){if(!r.ok)throw new Error('no data');return r.json();})
 .then(function(data){
   document.getElementById('updated-top').textContent=fmtUpdated(data.updated_at);
@@ -648,7 +876,7 @@ fetch('data.json').then(function(r){if(!r.ok)throw new Error('no data');return r
   document.getElementById('newest-top').textContent=rows[0].species+', '+fmtDate(rows[0].date);
   renderLatest(rows[0]);
   meta.textContent='Last gathered '+fmtUpdated(data.updated_at)+'. Gathered again each Sunday. '+rows.length+' sightings listed.';
-  applySort();renderStats(data);
+  applySort();renderStats(data);linkifyCards();route();
 })
 .catch(function(){
   document.getElementById('updated-top').textContent='unavailable';
