@@ -175,6 +175,7 @@ html,body{overflow-x:clip}
 <button role="tab" id="tab-places" aria-selected="false" aria-controls="panel-places" data-tab="places" tabindex="-1">Places to watch</button>
 <button role="tab" id="tab-stats" aria-selected="false" aria-controls="panel-stats" data-tab="stats" tabindex="-1">Stats</button>
 <button role="tab" id="tab-trackers" aria-selected="false" aria-controls="panel-trackers" data-tab="trackers" tabindex="-1">Trackers</button>
+<button role="tab" id="tab-report" aria-selected="false" aria-controls="panel-report" data-tab="report" tabindex="-1">Report a sighting</button>
 <button role="tab" id="tab-about" aria-selected="false" aria-controls="panel-about" data-tab="about" tabindex="-1">About</button>
 </div>
 <button id="bigtext" type="button" aria-pressed="false">Make text bigger</button>
@@ -511,6 +512,34 @@ html,body{overflow-x:clip}
     </article>
   </div>
   <p class="note" style="margin-top:18px">Watch by the <b>Scottish Marine Wildlife Watching Code</b> (NatureScot): keep your distance, never chase or crowd an animal, and let it come to you, or not at all.</p>
+</div>
+
+<div data-panel="report" id="panel-report" role="tabpanel" aria-labelledby="tab-report" hidden>
+<h2>Report a sighting</h2>
+<p class="note">Seen something within 50 km of Thurso? Send it here. Reports are checked before they appear on the Latest tab, so nothing unverified is published. Your name is optional and no account is needed.</p>
+<form id="report-form" style="display:grid;gap:12px;max-width:520px">
+<label>Species <input name="species" required maxlength="80" placeholder="e.g. Orca" style="display:block;width:100%;padding:10px;font-size:16px"></label>
+<label>How many <input name="count" type="number" min="1" max="1000" style="display:block;width:100%;padding:10px;font-size:16px"></label>
+<label>Place <input name="place" required maxlength="120" placeholder="e.g. John o' Groats pier" style="display:block;width:100%;padding:10px;font-size:16px"></label>
+<label>Date <input name="date" type="date" required style="display:block;width:100%;padding:10px;font-size:16px"></label>
+<label>Your name (optional) <input name="observer" maxlength="60" style="display:block;width:100%;padding:10px;font-size:16px"></label>
+<label>Notes (optional) <textarea name="notes" maxlength="500" rows="3" style="display:block;width:100%;padding:10px;font-size:16px"></textarea></label>
+<button type="submit" style="min-height:44px;font-size:16px;font-weight:700">Send report</button>
+<p id="report-status" role="status"></p>
+</form>
+<script>
+document.getElementById('report-form').addEventListener('submit',function(e){
+ e.preventDefault();
+ var f=new FormData(e.target),status=document.getElementById('report-status');
+ var body={species:f.get('species'),place:f.get('place'),date:f.get('date'),observer:f.get('observer')||null,notes:f.get('notes')||null};
+ var c=parseInt(f.get('count'),10); if(c)body.count=c;
+ status.textContent='Sending...';
+ fetch('https://family-apps-475104676099.europe-west2.run.app/submit',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)})
+ .then(function(r){if(!r.ok)throw new Error(r.status);return r.json();})
+ .then(function(){status.textContent='Thank you. Your report is in the checking queue and will appear once approved.';e.target.reset();})
+ .catch(function(){status.textContent='That did not send. Please try again in a minute.';});
+});
+</script>
 </div>
 
 <div data-panel="about" id="panel-about" role="tabpanel" aria-labelledby="tab-about" hidden>
@@ -877,7 +906,7 @@ function linkifyCards(){
 }
 
 
-fetch('data.json').then(function(r){if(!r.ok)throw new Error('no data');return r.json();})
+fetch('https://family-apps-475104676099.europe-west2.run.app/sightings').then(function(r){if(!r.ok)throw new Error('no data');return r.json();}).then(function(d){return {updated_at:new Date().toISOString(),sightings:d.sightings||[]};}).catch(function(){return fetch('data.json').then(function(r){if(!r.ok)throw new Error('no data');return r.json();});})
 .then(function(data){
   document.getElementById('updated-top').textContent=fmtUpdated(data.updated_at);
   rows=(data.sightings||[]).slice();
