@@ -140,6 +140,20 @@ a.bar-row:hover{background:var(--wood)}
 .detail img.photo{max-width:100%;border-radius:6px;border:1px solid var(--hairline)}
 :focus-visible{outline:3px solid var(--ochre);outline-offset:2px}
 @media(max-width:640px){.detail dl{grid-template-columns:1fr}.detail dt{padding-top:8px}}
+
+/* Phone-width pass 29 Dec 2026 */
+html,body{overflow-x:clip}
+@media(max-width:640px){
+.sitenav .wrap{flex-wrap:nowrap;gap:8px}
+.subtabs{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;min-width:0}
+.subtabs::-webkit-scrollbar{display:none}
+.subtabs button{flex:0 0 auto;white-space:nowrap}
+#bigtext{flex:0 0 auto}
+.stat{flex:1 1 40%}
+.bar-label{overflow-wrap:anywhere}
+.crumbs a{padding:12px 2px}
+.sight-list .where,.sight-list .what{overflow-wrap:anywhere}
+}
 </style>
 </head>
 <body>
